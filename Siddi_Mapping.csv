@@ -1,0 +1,9 @@
+Phrase,Dialogic_Role,Temporal_Velocity,Semantic_State,Performance context
+sobilale sobilal,Lead_Call,1,Lexical,Invocation
+ho yale sobilal,Chorus_Response,1,Lexical,Invocation
+sobilale sobilal,Lead_Call,20,Transitional,Acceleration
+ho yale sobilal,Chorus_Response,20,Transitional,Acceleration
+sobilale sobilal,Chorus_Response,70,Percussive,Trance_Entry
+ho yale sobilal,Chorus_Response,70,Percussive,Trance_Entry
+Gor gor,Lead_Call,100,Percussive_Ritual,Coconut_Breaking
+Bava gor,Chorus_Response,100,Percussive_Ritual,Coconut_Breaking
